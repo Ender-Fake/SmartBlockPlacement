@@ -1,5 +1,1 @@
-### Added
-- Support NeoForge
-
-### Changed
-- Changed distance calculation method for Sable compatibility
+- Added support for Minecraft 26.4
