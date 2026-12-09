@@ -2,10 +2,10 @@
 mod.group = "com.enderium"
 mod.id = "smartblockplacement"
 mod.name = "Smart Block Placement"
-mod.version = "2.1"
+mod.version = "2.2"
 
-deps.fabric_loader = "0.19.5"
-loomx.loom_version = "1.18-SNAPSHOT"
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19-SNAPSHOT"
 
 
 ["1.20.1"]
@@ -101,3 +101,17 @@ deps.modmenu="21.0.0"
 mod.mc_compat = "[26.3, 26.4)"
 deps.neo_loader = "26.3.0.88"
 
+["26.4"]
+mod.mc_releases = ["26.4"]
+deps.cloth_config="26.4.162"
+
+
+[fabric."26.4"]
+mod.mc_compat = ">=26.4"
+deps.fabric_api = "0.169.2+26.4"
+deps.modmenu="22.0.0-beta.2"
+
+
+[neoforge."26.4"]
+mod.mc_compat = "[26.4, 27.1)"
+deps.neo_loader = "26.4.0.0-beta"

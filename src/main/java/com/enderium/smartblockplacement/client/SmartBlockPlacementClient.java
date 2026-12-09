@@ -4,12 +4,13 @@ import com.enderium.smartblockplacement.SmartBlockPlacementCommon;
 import com.enderium.smartblockplacement.config.SmartBlockPlacementConfig;
 import com.enderium.smartblockplacement.config.SmartBlockPlacementConfig.Values;
 import com.mojang.blaze3d.platform.InputConstants;
+import net.minecraft.ChatFormatting;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.chat.ChatListener;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
-import net.minecraft.world.item.DyeColor;
+import net.minecraft.network.chat.TextColor;
 
 import java.awt.*;
 
@@ -68,13 +69,13 @@ public class SmartBlockPlacementClient {
 
     public enum DebugType {
         INFO(new Color(211, 255, 198).getRGB()),
-        WARNING(DyeColor.YELLOW),
-        ERROR(DyeColor.RED);
+        WARNING(ChatFormatting.YELLOW),
+        ERROR(ChatFormatting.RED);
 
         public final int color;
 
-        DebugType(DyeColor color) {
-            this.color = color.getTextColor();
+        DebugType(ChatFormatting color) {
+            this.color = TextColor.fromLegacyFormat(color).getValue();
         }
 
         DebugType(int color) {
