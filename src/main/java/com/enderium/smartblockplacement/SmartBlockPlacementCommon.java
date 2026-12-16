@@ -13,8 +13,8 @@ public class SmartBlockPlacementCommon {
 
     public static final String MODID = "smartblockplacement";
     public static final Logger LOGGER = LoggerFactory.getLogger(MODID);
-    public static final String VERSION = /*$ mod_version*/ "2.1";
-    public static final String MINECRAFT = /*$ minecraft*/ "26.3";
+    public static final String VERSION = /*$ mod_version*/"2.3";
+    public static final String MINECRAFT = /*$ minecraft*/"26.3";
 
     public static final MutableComponent LABEL = withColor(Component.literal("[SmartBlockPlacement]"),ModColors.GREEN_MOD_COLOR);
 

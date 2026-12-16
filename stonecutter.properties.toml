@@ -2,7 +2,7 @@
 mod.group = "com.enderium"
 mod.id = "smartblockplacement"
 mod.name = "Smart Block Placement"
-mod.version = "2.2"
+mod.version = "2.3"
 
 deps.fabric_loader = "0.20.1"
 loomx.loom_version = "1.19-SNAPSHOT"
