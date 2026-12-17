@@ -26,7 +26,7 @@ public class SmartBlockPlacementClient {
     //? if >=1.21.11 {
     public static final KeyMapping.Category mainCategory = KeyMapping.Category.register(SmartBlockPlacementCommon.modId("main"));
     //?} else
-    //public static final String mainCategory = "category.smartblockplacement.main";
+    //public static final String mainCategory = "key.category.smartblockplacement.main";
 
     public static final KeyMapping smartPlacementKey = new KeyMapping("key.smartblockplacement.switch_smart_placement", InputConstants.KEY_GRAVE, mainCategory);
 

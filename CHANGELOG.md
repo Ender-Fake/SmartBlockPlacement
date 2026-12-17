@@ -1,1 +1,2 @@
-- Added support for Minecraft 26.4
+### Fixed
+- Fixed missing button registration in control settings (NeoForge)
